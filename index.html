@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d13">
+  <title>GRAND THEFT ADVENTURE II — V0.1</title>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game"></div>
+  <div id="vignette"></div>
+  <header class="topbar">
+    <div class="brand"><span class="brand-mark">S</span><div><b>STRAKO GAMES</b><small>OPEN WORLD DIVISION</small></div></div>
+    <div class="build">GTA II <span>V0.1 DEV BUILD</span></div>
+  </header>
+
+  <section id="intro" class="overlay">
+    <div class="intro-card">
+      <div class="eyebrow">STRAKO GAMES PRESENTS</div>
+      <h1>GRAND THEFT<br><em>ADVENTURE II</em></h1>
+      <p>A new life begins in Los Andes.</p>
+      <div class="intro-meta"><span>OPEN WORLD PROTOTYPE</span><span>BUILD 001</span></div>
+      <button id="startBtn">START GAME <span>↗</span></button>
+      <small class="disclaimer">Development prototype • Internet connection required to load Three.js</small>
+    </div>
+  </section>
+
+  <section id="hud" class="hidden">
+    <div class="mission-panel">
+      <div class="panel-label"><span class="live-dot"></span> CURRENT OBJECTIVE</div>
+      <h2 id="missionTitle">THE RETURN</h2>
+      <p id="missionText">Reach the marked meeting point near the city boulevard.</p>
+      <div class="objective-progress"><span id="progressBar"></span></div>
+      <small id="objectiveStatus">OBJECTIVE 1 / 1</small>
+    </div>
+    <div class="location-panel"><span class="location-icon">⌖</span><div><small>LOS ANDES</small><b id="district">DOWNTOWN</b></div></div>
+    <div class="stats">
+      <div><small>HEALTH</small><b><i class="health-bar"></i> 100</b></div>
+      <div><small>WALLET</small><b>$ 2,500</b></div>
+      <div><small>TIME</small><b id="clock">08:00</b></div>
+    </div>
+    <div class="controls-hint"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> MOVE <span>•</span> <kbd>SHIFT</kbd> RUN <span>•</span> <kbd>E</kbd> INTERACT <span>•</span> <kbd>V</kbd> CAMERA</div>
+    <div id="toast" class="toast"></div>
+    <div id="crosshair" class="crosshair"></div>
+  </section>
+
+  <section id="pause" class="overlay hidden">
+    <div class="pause-card">
+      <div class="eyebrow">LOS ANDES • PAUSED</div>
+      <h2>GAME PAUSED</h2>
+      <p>Your progress is saved locally in this browser.</p>
+      <button id="resumeBtn">RESUME GAME</button>
+      <button id="saveBtn" class="secondary">SAVE PROGRESS</button>
+      <div class="pause-note">Press ESC to return to the game</div>
+    </div>
+  </section>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
